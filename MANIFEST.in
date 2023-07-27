@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include account_restriction *.css
+recursive-include account_restriction *.csv
+recursive-include account_restriction *.html
+recursive-include account_restriction *.ico
+recursive-include account_restriction *.js
+recursive-include account_restriction *.json
+recursive-include account_restriction *.md
+recursive-include account_restriction *.png
+recursive-include account_restriction *.py
+recursive-include account_restriction *.svg
+recursive-include account_restriction *.txt
+recursive-exclude account_restriction *.pyc
